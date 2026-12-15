@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ricardo Juliano, Desenvolvedor Android</title>
-<meta name="description" content="Portfólio de Ricardo Juliano, desenvolvedor Android (Kotlin e Jetpack Compose) em transição de carreira, Buenópolis, MG.">
+<title>Ricardo Juliano | Desenvolvedor Android e Analista de Sistemas Júnior</title>
+<meta name="description" content="Portfólio de Ricardo Juliano: desenvolvedor Android (Kotlin e Jetpack Compose) e analista de sistemas júnior, com experiência em requisitos, dados e processos. Buenópolis, MG.">
 
 <meta name="theme-color" content="#F5EDEA">
 <link rel="canonical" href="https://meu-portfolio-sigma-self.vercel.app/">
@@ -13,13 +13,13 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Ricardo Juliano">
-<meta property="og:title" content="Ricardo Juliano, Desenvolvedor Android">
-<meta property="og:description" content="Portfólio de Ricardo Juliano, desenvolvedor Android (Kotlin e Jetpack Compose) em transição de carreira, Buenópolis, MG.">
+<meta property="og:title" content="Ricardo Juliano | Desenvolvedor Android e Analista de Sistemas Júnior">
+<meta property="og:description" content="Portfólio de Ricardo Juliano: desenvolvedor Android (Kotlin e Jetpack Compose) e analista de sistemas júnior, com experiência em requisitos, dados e processos. Buenópolis, MG.">
 <meta property="og:image" content="https://meu-portfolio-sigma-self.vercel.app/img/og-image.jpg">
 <meta property="og:url" content="https://meu-portfolio-sigma-self.vercel.app/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Ricardo Juliano, Desenvolvedor Android">
-<meta name="twitter:description" content="Portfólio de Ricardo Juliano, desenvolvedor Android (Kotlin e Jetpack Compose) em transição de carreira, Buenópolis, MG.">
+<meta name="twitter:title" content="Ricardo Juliano | Desenvolvedor Android e Analista de Sistemas Júnior">
+<meta name="twitter:description" content="Portfólio de Ricardo Juliano: desenvolvedor Android (Kotlin e Jetpack Compose) e analista de sistemas júnior, com experiência em requisitos, dados e processos. Buenópolis, MG.">
 <meta name="twitter:image" content="https://meu-portfolio-sigma-self.vercel.app/img/og-image.jpg">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,8 +31,8 @@
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ricardo Juliano",
-  "jobTitle": "Desenvolvedor Android",
-  "description": "Desenvolvedor Android (Kotlin e Jetpack Compose) em transição de carreira, de Buenópolis, MG, em busca da primeira oportunidade como desenvolvedor.",
+  "jobTitle": "Desenvolvedor Android e Analista de Sistemas Júnior",
+  "description": "Desenvolvedor Android (Kotlin e Jetpack Compose) e analista de sistemas júnior, de Buenópolis, MG, com experiência prévia em requisitos, dados e processos.",
   "url": "https://meu-portfolio-sigma-self.vercel.app/",
   "image": "https://meu-portfolio-sigma-self.vercel.app/img/ricardo-perfil.jpg",
   "email": "mailto:rjulianojunior@gmail.com",
@@ -46,7 +46,7 @@
     "https://github.com/RicardoJuliano",
     "https://www.linkedin.com/in/ricardo-juliano"
   ],
-  "knowsAbout": ["React", "TypeScript", "Next.js", "Node.js", "Express", "PostgreSQL", "Supabase", "MongoDB", "Ktor", "Kotlin", "Jetpack Compose", "Room", "Three.js"]
+  "knowsAbout": ["React", "TypeScript", "Next.js", "Node.js", "Express", "PostgreSQL", "Supabase", "MongoDB", "Ktor", "Kotlin", "Jetpack Compose", "Room", "Three.js", "SQL", "Power BI", "Levantamento de requisitos"]
 }
 </script>
 <style>
@@ -252,6 +252,29 @@
   }
   .hero .corner.left{ left: 28px; font-weight: 600; font-size: 1.1rem; color: var(--ink); }
   .hero .corner.right{ right: 28px; letter-spacing: 0.02em; }
+
+
+  /* ---- subtítulo do hero ---- */
+  .hero-sub{
+    margin: 26px 0 0;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: clamp(0.74rem, 2.2vw, 0.92rem);
+    letter-spacing: .04em;
+    color: var(--ink-soft);
+  }
+
+  /* ---- como eu trabalho ---- */
+  section.como{ padding: 100px 0 40px; border-top: 1px solid var(--line); }
+  .como-head h2{ font-size: clamp(2.2rem, 5.5vw, 3.2rem); margin: 0 0 14px; font-weight: 700; }
+  .como-head p{ color: var(--ink-soft); font-size: 1.02rem; line-height: 1.65; max-width: 62ch; margin: 0 0 36px; }
+  .como-grid{ display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+  .como-item{ border-top: 1.5px solid var(--ink); padding-top: 14px; }
+  .como-item .n{ font-family: 'IBM Plex Mono', monospace; font-size: 0.72rem; letter-spacing: .1em; color: var(--accent-2); }
+  .como-item h3{ font-size: 1.15rem; margin: 6px 0 8px; font-weight: 600; }
+  .como-item p{ font-size: 0.9rem; line-height: 1.55; color: var(--ink-soft); margin: 0; }
+  .como-nota{ margin: 30px 0 0; font-family: 'IBM Plex Mono', monospace; font-size: 0.78rem; color: var(--ink-soft); }
+  @media (max-width: 900px){ .como-grid{ grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 520px){ .como-grid{ grid-template-columns: 1fr; } }
 
   /* ---------------- about ---------------- */
 
@@ -992,6 +1015,7 @@
 <nav class="menu" id="menu" aria-label="Seções da página">
   <a href="#sobre">Sobre</a>
   <a href="#frentes">Frentes</a>
+  <a href="#como-eu-trabalho">Como trabalho</a>
   <a href="#projetos">Projetos</a>
   <a href="#contato">Contato</a>
 </nav>
@@ -1003,6 +1027,7 @@
     <h1 aria-label="Ricardo Juliano, Desenvolvedor Android"><span class="hero-name" aria-hidden="true">Ricardo Juliano</span><span class="line" id="heroWord" aria-hidden="true">Desenvolvedor</span><span class="script" aria-hidden="true">Android</span></h1>
     <span class="accent-mark a2" aria-hidden="true">&#10038;</span>
   </div>
+  <p class="hero-sub">Kotlin e Jetpack Compose &#8226; requisitos, dados e processos</p>
   <a class="avatar mono" href="#sobre" aria-label="Rolar para a seção Sobre">&#8595;&#xFE0E;</a>
   <span class="scroll-hint" aria-hidden="true">role</span>
   <span class="corner left">&copy;2026</span>
@@ -1025,11 +1050,15 @@
       checkout, painel administrativo, importação de nota fiscal e uma
       consultora de estilo feita com a API da Anthropic (Claude), com testes
       de API e de ponta a ponta.</p>
-      <p>Moro em Buenópolis, Minas Gerais. Até outubro de 2026, administrei
-      carteiras PF, PJ e Agro numa cooperativa de crédito, o que me deu uma
-      visão de dentro de como sistemas financeiros funcionam. Agora estou em
-      transição de carreira, em busca da minha primeira oportunidade como
-      desenvolvedor.</p>
+      <p>Moro em Buenópolis, Minas Gerais. Sou bacharel em Sistemas de Informação
+      e, de janeiro de 2024 a outubro de 2026, fui Assistente de Negócios PJ numa
+      cooperativa de crédito (Sicredi). Lá registrei as demandas da carteira no CRM,
+      montei em Excel os controles da equipe (visitas, metas e escala de eventos),
+      acompanhei indicadores no Power BI e resolvi pendências que dependiam de
+      outras áreas, como casos de fraude e do MED do Pix. Isso me deu uma visão de
+      dentro de como os sistemas financeiros funcionam e do que quem os usa
+      precisa. Agora estou em transição de carreira, em busca da minha primeira
+      oportunidade em tecnologia, como desenvolvedor ou analista de sistemas.</p>
     </div>
   </div>
 </section>
@@ -1050,6 +1079,10 @@
       <span class="tags">Kotlin &#8226; Jetpack Compose &#8226; Room &#8226; Retrofit &#8226; MVVM</span>
     </div>
     <div class="frente reveal">
+      <h3>Requisitos, dados e processos</h3>
+      <span class="tags">SQL &#8226; Power BI &#8226; Excel &#8226; CRM &#8226; Documentação de requisitos</span>
+    </div>
+    <div class="frente reveal">
       <h3>Frontend</h3>
       <span class="tags">React &#8226; Next.js &#8226; TypeScript &#8226; Tailwind CSS</span>
     </div>
@@ -1064,6 +1097,21 @@
     <div class="frente reveal">
       <h3>Jogos e tempo real</h3>
       <span class="tags">Three.js &#8226; WebSocket &#8226; Jetpack Compose</span>
+    </div>
+  </div>
+</section>
+
+<section class="como" id="como-eu-trabalho">
+  <div class="wrap">
+    <div class="como-head reveal">
+      <h2>Como eu trabalho</h2>
+      <p>Antes de programar, gosto de entender quem vai usar e o que dói hoje. Foi assim no Sicredi e é assim que penso os meus projetos.</p>
+    </div>
+    <div class="como-grid reveal-group">
+      <div class="como-item reveal"><span class="n">01</span><h3>Ouvir o problema</h3><p>Converso com quem faz o trabalho e entendo a rotina antes de propor qualquer solução. O CaixaPJ nasceu do atendimento a empresas que eu fazia no dia a dia.</p></div>
+      <div class="como-item reveal"><span class="n">02</span><h3>Registrar com clareza</h3><p>Anoto a necessidade, as regras e o que fica de fora. Nos projetos, cada card deste portfólio diz o que foi feito e também o que ainda não existe.</p></div>
+      <div class="como-item reveal"><span class="n">03</span><h3>Acompanhar pendências</h3><p>No Sicredi, cada demanda ia para o CRM e eu acompanhava com as áreas envolvidas até a resolução, como nos casos de fraude e do MED do Pix.</p></div>
+      <div class="como-item reveal"><span class="n">04</span><h3>Testar e conferir</h3><p>Nos projetos, regras de negócio cobertas por testes automatizados e integração contínua. No trabalho, indicadores acompanhados em planilha e Power BI.</p></div>
     </div>
   </div>
 </section>
@@ -1152,7 +1200,7 @@
         <a class="card-link" href="https://github.com/RicardoJuliano/StudyTasks" target="_blank" rel="noopener" aria-label="Abrir repositório de StudyTasks"></a>
         <div class="shot">
           <video class="lazy-video" src="video/studytaks.mp4" poster="img/studytaks-poster.jpg" loop muted playsinline preload="metadata" aria-label="Gravação de tela do app StudyTasks: checklist de estudo offline-first com tarefas e navegação inferior Tasks, Progress e Profile."></video>
-          <div class="chrome"><span></span><span></span><span></span><span class="url">study-taks</span></div>
+          <div class="chrome"><span></span><span></span><span></span><span class="url">study-tasks</span></div>
           <span class="live">APK disponível</span>
         </div>
         <div class="meta">
@@ -1236,6 +1284,11 @@
           </div>
         </div>
       </div>
+
+    </div>
+
+    <p class="sub-head more reveal">/Experimentos e estudos</p>
+    <div class="grid reveal-group">
 
       <div class="card compact c2 reveal">
         <a class="card-link" href="https://trokei-seven.vercel.app" target="_blank" rel="noopener" aria-label="Abrir demo ao vivo de trokei"></a>
@@ -1332,9 +1385,9 @@
   <div class="wrap contact-grid reveal-group">
     <div class="reveal">
       <h2>Vamos<br>conversar.</h2>
-      <p>Estou buscando minha primeira oportunidade como desenvolvedor: vagas de desenvolvedor Android júnior e também freelas. Se você acha que eu me encaixo, me chama por qualquer um desses canais.</p>
+      <p>Estou buscando minha primeira oportunidade em tecnologia: vagas júnior de desenvolvedor Android ou de analista de sistemas, e também freelas. Se você acha que eu me encaixo, me chama por qualquer um desses canais.</p>
       <div class="cta-row">
-        <a class="solid" href="mailto:rjulianojunior@gmail.com?subject=Vaga%20j%C3%BAnior%20de%20desenvolvedor%20Android">Vaga júnior</a>
+        <a class="solid" href="mailto:rjulianojunior@gmail.com?subject=Vaga%20j%C3%BAnior">Vaga júnior</a>
         <a href="mailto:rjulianojunior@gmail.com?subject=Projeto%20freelancer">Freela</a>
       </div>
     </div>
@@ -1342,8 +1395,7 @@
       <a href="mailto:rjulianojunior@gmail.com">E-mail <span class="tag mono">rjulianojunior@gmail.com</span></a>
       <a href="https://github.com/RicardoJuliano" target="_blank" rel="noopener">GitHub <span class="tag mono">RicardoJuliano</span></a>
       <a href="https://www.linkedin.com/in/ricardo-juliano" target="_blank" rel="noopener">LinkedIn <span class="tag mono">ricardo-juliano</span></a>
-      <!-- CURRÍCULO: quando o PDF existir, colocar aqui um link, por exemplo:
-           <a href="/curriculo.pdf" download>Currículo <span class="tag mono">PDF</span></a> -->
+      <a href="https://wa.me/5538998286015?text=Ol%C3%A1%2C%20Ricardo!%20Vi%20seu%20portf%C3%B3lio." target="_blank" rel="noopener">WhatsApp <span class="tag mono">(38) 99828-6015</span></a>
     </div>
   </div>
 </section>
@@ -1358,6 +1410,7 @@
         <div class="pills">
           <a href="#sobre">Sobre</a>
           <a href="#frentes">Frentes</a>
+          <a href="#como-eu-trabalho">Como trabalho</a>
           <a href="#projetos">Projetos</a>
           <a href="#contato">Contato</a>
         </div>
